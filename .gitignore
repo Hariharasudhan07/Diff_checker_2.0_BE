@@ -1,0 +1,12 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+
+*.egg-info
+
+# Virtual environments
+.venv
+
+.env
+
+backup.zip

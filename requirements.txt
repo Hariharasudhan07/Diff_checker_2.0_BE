@@ -1,0 +1,11 @@
+streamlit
+langchain
+langchain-groq
+python-dotenv
+pymupdf4llm
+llama-index
+tiktoken
+pymupdf
+fastapi
+uvicorn[standard]
+python-multipart
